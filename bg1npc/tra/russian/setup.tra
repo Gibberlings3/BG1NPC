@@ -1,0 +1,7 @@
+// Only the names used in the game. Everything else is taken from the English setup.tra,
+// because Russian component names are not displayed correctly in the installer window.
+@1118  = ~Акен Делл~
+@1119  = ~Кайлан~
+@1120  = ~Файзах Тин~
+@1121  = ~Ранс~
+@1122  = ~Вайл~
